@@ -1620,25 +1620,6 @@
       "ecourtsUrl": ""
     },
     {
-      "id": "wadc-2026-93",
-      "citation": "[2026] WADC 93",
-      "courtTag": "WADC",
-      "year": "2026",
-      "num": "93",
-      "caseName": "Re RC",
-      "jadeUrl": "https://jade.io/viewArticle.html?aid=1270862&pid=114283833&h=1479369554",
-      "blurb": "Re RC [2026] WADC 93",
-      "via": "link",
-      "nameSuspect": false,
-      "firstSeen": "2026-10-06T11:04:56.773389+00:00",
-      "notified": true,
-      "holdReason": "",
-      "heldNotified": false,
-      "catchwords": "Criminal injuries compensation - Extension of time to bring claim - Whether failure to assist investigators - Turns on own facts",
-      "hcaMeta": {},
-      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=db608be5-bf71-45e5-a446-5d08f99f722c"
-    },
-    {
       "id": "hcasj-2026-33",
       "citation": "[2026] HCASJ 33",
       "courtTag": "HCASJ",
@@ -2984,14 +2965,29 @@
       "catchwords": "",
       "hcaMeta": {},
       "ecourtsUrl": ""
+    },
+    {
+      "id": "wadc-2026-115",
+      "citation": "[2026] WADC 115",
+      "courtTag": "WADC",
+      "year": "2026",
+      "num": "115",
+      "caseName": "R v Caratti",
+      "jadeUrl": "https://jade.io/summary/mnc/2026/WADC/115",
+      "blurb": "Criminal law - Taxation fraud related offences pursuant to Criminal Code (Cth) - Lodgement of Business Activity Statement (BAS) for the purposes of A New Tax System (Goods and Services Tax) Act 1999 (Cth) - Summons served on Commissioner of Taxation to produce a record or thing in criminal proceedings - Whether Commissioner can be compelled to produce a record - 'Protected information' - Section 355‑75 Schedule 1 Tax Administration Act 1953 (Cth)",
+      "via": "ecourts",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-05T13:02:13.591202+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "Criminal law - Taxation fraud related offences pursuant to Criminal Code (Cth) - Lodgement of Business Activity Statement (BAS) for the purposes of A New Tax System (Goods and Services Tax) Act 1999 (Cth) - Summons served on Commissioner of Taxation to produce a record or thing in criminal proceedings - Whether Commissioner can be compelled to produce a record - 'Protected information' - Section 355‑75 Schedule 1 Tax Administration Act 1953 (Cth)",
+      "hcaMeta": {},
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=641dabda-4d03-45d4-ac54-e99aa66d4680"
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2001-321",
-    "wasca-2001-354",
-    "wasca-2000-288",
-    "wasca-2010-113",
     "wasca-2016-157",
     "wasca-2016-194",
     "wasca-2019-57",
@@ -3487,7 +3483,11 @@
     "wasca-2026-167",
     "hcasj-2026-41",
     "wasc-2026-539",
-    "hcasj-2026-43"
+    "hcasj-2026-43",
+    "wasc-2026-541",
+    "wasc-2026-543",
+    "wadc-2019-77",
+    "wadc-2019-113"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
