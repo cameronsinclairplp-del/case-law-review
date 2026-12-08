@@ -2794,11 +2794,29 @@
       "catchwords": "",
       "hcaMeta": {},
       "ecourtsUrl": ""
+    },
+    {
+      "id": "wasca-2026-171",
+      "citation": "[2026] WASCA 171",
+      "courtTag": "WASCA",
+      "year": "2026",
+      "num": "171",
+      "caseName": "Walter (a pseudonym) v The State of Western Australia",
+      "jadeUrl": "https://jade.io/alert/open/fDqIGIz6iWv9HPfdSkldzQ?go=case&n=13",
+      "blurb": "Walter (a pseudonym) v The State of Western Australia [2026] WASCA 171",
+      "via": "link",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-08T21:45:50.384447+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "",
+      "hcaMeta": {},
+      "ecourtsUrl": ""
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2019-15",
     "wasca-2004-187",
     "wasca-2018-10",
     "wasca-2016-41",
@@ -3297,7 +3315,8 @@
     "wasc-2026-404",
     "wadc-2026-118",
     "wadc-2022-113",
-    "wadc-2022-50"
+    "wadc-2022-50",
+    "wasc-2026-549"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
