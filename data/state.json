@@ -2791,16 +2791,13 @@
       "notified": true,
       "holdReason": "",
       "heldNotified": false,
-      "catchwords": "",
+      "catchwords": "Sentencing appeal - Express errors - Materiality of express error - Bugmy principles - No different sentence should have been imposed",
       "hcaMeta": {},
-      "ecourtsUrl": ""
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=e4eca2db-48ee-4f6c-9d45-0859ccd65805"
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2004-187",
-    "wasca-2018-10",
-    "wasca-2016-41",
     "wasca-2004-248",
     "wasca-2024-70",
     "wasca-2006-2",
@@ -3297,7 +3294,10 @@
     "wadc-2026-118",
     "wadc-2022-113",
     "wadc-2022-50",
-    "wasc-2026-549"
+    "wasc-2026-549",
+    "wadc-2026-109",
+    "wasc-2026-546",
+    "wasc-2026-544"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
