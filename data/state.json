@@ -2794,11 +2794,48 @@
       "catchwords": "Sentencing appeal - Express errors - Materiality of express error - Bugmy principles - No different sentence should have been imposed",
       "hcaMeta": {},
       "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=e4eca2db-48ee-4f6c-9d45-0859ccd65805"
+    },
+    {
+      "id": "wasca-2026-173",
+      "citation": "[2026] WASCA 173",
+      "courtTag": "WASCA",
+      "year": "2026",
+      "num": "173",
+      "caseName": "Fleming v The State of Western Australia",
+      "jadeUrl": "https://jade.io/alert/open/FvPG3kVrL_pfamyjtTqmjg?go=case&n=7",
+      "blurb": "Fleming v The State of Western Australia [2026] WASCA 173",
+      "via": "link",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-10T00:36:11.038493+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "",
+      "hcaMeta": {},
+      "ecourtsUrl": ""
+    },
+    {
+      "id": "wasc-2026-428",
+      "citation": "[2026] WASC 428",
+      "courtTag": "WASC",
+      "year": "2026",
+      "num": "428",
+      "caseName": "Lee v The State of Western Australia (S)",
+      "jadeUrl": "https://jade.io/alert/open/FvPG3kVrL_pfamyjtTqmjg?go=case&n=27",
+      "blurb": "Lee v The State of Western Australia [2026] WASC 428 (S)",
+      "via": "link",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-10T00:36:11.038497+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "",
+      "hcaMeta": {},
+      "ecourtsUrl": ""
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2004-248",
     "wasca-2024-70",
     "wasca-2006-2",
     "wasca-2000-393",
@@ -3297,7 +3334,8 @@
     "wasc-2026-549",
     "wadc-2026-109",
     "wasc-2026-546",
-    "wasc-2026-544"
+    "wasc-2026-544",
+    "wasc-2026-551"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
