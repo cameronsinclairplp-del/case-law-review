@@ -1,5 +1,92 @@
 [
   {
+    "id": "hca-2026-48",
+    "date": "2026-12-02",
+    "court": "High Court of Australia",
+    "courtTag": "HCA",
+    "caseName": "GBU v The King",
+    "citation": "[2026] HCA 48",
+    "decided": "02/12/2026",
+    "appealFrom": "Court of Appeal of the Supreme Court of Queensland (R v GBU [2025] QCA 196)",
+    "outcome": "Appeal dismissed (3:2). The 12-year sentence stands.",
+    "weight": "High Court of Australia, five-judge bench — binding and authoritative on the sentencing principles stated, though applied to Queensland legislation. Decision by majority of three; Gordon and Edelman JJ dissented.",
+    "tags": [
+      "sentencing",
+      "manslaughter",
+      "diminished responsibility",
+      "drug-induced psychosis",
+      "general deterrence",
+      "moral culpability",
+      "Verdins principles",
+      "mental impairment",
+      "self-intoxication",
+      "domestic violence offence"
+    ],
+    "relevance": "AWARENESS",
+    "oneLine": "High Court confirms a drug-induced psychosis from long-term abuse has no fixed rule either way at sentencing — moral culpability and deterrence remain matters for the sentencing judge's discretion.",
+    "whatHappened": "GBU strangled his wife on 14/02/2022 at a resort while suffering a drug-induced psychotic illness that produced delusional beliefs she was a threat and had stolen his licence and Medicare card. The psychosis arose from his sustained methylamphetamine abuse and dependence, not from drug use at the time of the offence. The Mental Health Court (Qld) found diminished responsibility, so the murder charge was discontinued and he pleaded guilty to manslaughter under <i>Criminal Code</i> (Qld) s 304A. The sentencing judge treated the case as an appropriate vehicle for general deterrence, emphasising that GBU's own drug use caused his condition, and imposed 12 years. The Queensland Court of Appeal refused leave to appeal against sentence.",
+    "whatHeld": "Appeal dismissed. The majority (GAGELER CJ, JAGOT and BEECH-JONES JJ) held there is <b>no rule that a mental condition resulting from self-intoxication (including long-term drug abuse) can never reduce moral culpability or operate in mitigation</b>, and equally no rule that it automatically does so — the weight given to moral culpability and to general and specific deterrence is <b>a matter for the sentencing judge's discretion under</b> <i>House v The King</i>. A reduction in moral culpability does not automatically produce a reduced sentence, as other factors such as community protection may carry more weight. The <i>Verdins</i> principles apply, and diminished responsibility does not mean the offence is treated as already mitigated — an offender is sentenced for the offence of which they are convicted. On the facts, the sentencing judge had not applied any forbidden rule, so the Court of Appeal did not err. GORDON and EDELMAN JJ dissented, holding the judge wrongly applied general deterrence without moderation given the remote causal link between the past drug use and the offending.",
+    "whatItMeans": "This is a <b>sentencing-principles decision, not an investigation or charging decision</b>, so it changes little in how you build a brief. Be aware that where an offender's offending flows from a mental condition — even one caused by their own long-term drug use — the law does <b>not</b> automatically treat that as aggravating or as mitigating; it turns on the individual facts. When you are gathering material that may bear on sentence (psychiatric history, drug history, foreseeability, whether the offender was intoxicated at the time), capture it thoroughly, because the degree of foresight and the remoteness between drug use and offending can matter to the sentencing court. Note the case concerns Queensland legislation; WA sentencing operates under its own statute, so treat the reasoning as persuasive principle rather than directly applicable provisions.",
+    "verdict": "AWARENESS — this is a High Court statement of sentencing principle on mental impairment and deterrence; it does not alter how you investigate, gather evidence or charge.",
+    "austliiUrl": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2026/48.html",
+    "jadeUrl": "https://jade.io/alert/open/gE5FjNW-P-RR1KTpgSqljg?go=case&n=1",
+    "files": {
+      "llm": "data/files/hca-2026-48/hca-2026-48.md"
+    },
+    "flags": [
+      "Sentencing-principles case, not an investigation/charging authority — relevance to frontline detective work is limited.",
+      "Applies Queensland legislation (<i>Criminal Code</i> (Qld) ss 303, 304A; <i>Penalties and Sentences Act 1992</i> (Qld) s 9); WA has separate sentencing legislation, so treat as persuasive only.",
+      "Decided 3:2 — Gordon and Edelman JJ dissented and would have allowed the appeal; the operative result is the majority dismissal.",
+      "Appellant anonymised as GBU (suppression consistent with domestic violence/mental health context)."
+    ]
+  },
+  {
+    "id": "hca-2026-47",
+    "date": "2026-12-02",
+    "court": "High Court of Australia",
+    "courtTag": "HCA",
+    "caseName": "Edmunds v The King",
+    "citation": "[2026] HCA 47",
+    "decided": "02/12/2026",
+    "appealFrom": "Supreme Court of Victoria (Court of Appeal) — Edmunds v The King [2025] VSCA 31",
+    "outcome": "Appeal dismissed. Conviction for murder stands.",
+    "weight": "High Court of Australia, five Justices, unanimous in result across two sets of reasons (Gordon A-CJ and Jagot J; Edelman, Gleeson and Beech-Jones JJ). Authoritative on construction of the Victorian provisions; persuasive on general onus-of-proof principles.",
+    "tags": [
+      "self-defence",
+      "murder",
+      "jury directions",
+      "evidential onus",
+      "legal onus",
+      "statutory construction",
+      "Zecevic",
+      "complicity",
+      "original aggressor",
+      "Victoria"
+    ],
+    "relevance": "",
+    "oneLine": "High Court dismisses murder appeal: self-defence evidential onus under <i>Crimes Act 1958</i> (Vic) s 322I attaches only to s 322K, while the s 322L \"response to lawful conduct\" exclusion is for the prosecution to prove.",
+    "whatHappened": "EDMUNDS was convicted of the murder of CAPOSIENA on the basis that she entered an agreement, arrangement or understanding with CASSIDY, or intentionally assisted, encouraged or directed him, to murder CAPOSIENA. On the evening of 12/03/2016 CASSIDY went to CAPOSIENA's home armed with a sawn-off shotgun intending to kill him. CAPOSIENA armed himself with a knife before opening the door. CASSIDY forced entry; in a struggle lasting \"a matter of seconds\" CAPOSIENA stabbed CASSIDY (who died) and CASSIDY shot CAPOSIENA in the head (who died). The only eyewitness was SILVA, CAPOSIENA's partner. At trial the judge (Lasry J) refused to direct the jury on self-defence (on behalf of CASSIDY). The Court of Appeal (Emerton P, Taylor JA, Kidd A-JA) refused leave to appeal. EDMUNDS appealed to the High Court.",
+    "whatHeld": "Appeal dismissed. The Court of Appeal was correct that EDMUNDS had not discharged the evidential onus of raising self-defence under s 322I(1), but it <b>misconstrued</b> the interaction of ss 322I, 322K and 322L. The Court held: (1) the evidential onus in s 322I(1) relates only to <b>self-defence as defined in s 322K</b>, not to the s 322L exclusion; (2) <b>s 322L places no evidential onus on the accused</b> — the prosecution bears both the evidential and legal onus of proving the person was responding to lawful conduct known to be lawful; (3) there is <b>no common law \"original aggressor rule\"</b> — <i>Zecevic</i> identifies only fact-dependent evidentiary matters, not a rule, and a person committed to a criminal purpose is not automatically barred from self-defence; (4) s 322K requires the conduct to be a genuine \"response\" — a causal connection between the defensive conduct and the belief. The error was <b>immaterial</b> because there was no evidence suggesting a reasonable possibility that CASSIDY believed shooting CAPOSIENA was necessary in self-defence, nor that his shooting was a \"response\" to being stabbed; the evidence showed he was carrying through a pre-formed murderous intent in a struggle lasting only seconds.",
+    "whatItMeans": "This is a Victorian statutory case, so it does <b>not</b> change WA self-defence law (governed by the <i>Criminal Code</i> (WA)). Treat it as background on how courts analyse self-defence onuses. The practical reminders for your casework: when self-defence is in play, understand the split between an <b>evidential onus</b> (a threshold the judge assesses) and the <b>legal onus</b> (which the prosecution must discharge beyond reasonable doubt before the jury). Build your brief so the evidence either raises or forecloses the realistic possibilities — here the prosecution succeeded because the <b>timeline (\"a matter of seconds\"), the location of wounds, and the concealed firearm</b> left no room for a belief in self-defence or a genuine \"response\". Capture those details precisely: sequence of events, who was armed and when, whether the accused could have known of a threat, and any evidence of de-escalation, retreat or hesitation. The case also confirms that an accused acting on a <b>pre-formed intent to kill</b> is not automatically disqualified from self-defence — it remains fact-dependent, so don't assume the point; gather the evidence.",
+    "verdict": "AWARENESS only — this turns on Victorian statutory provisions (<i>Crimes Act 1958</i> (Vic) ss 322I, 322K, 322L) that do not apply in WA, but the reasoning on onuses and on building evidence to foreclose self-defence is useful background.",
+    "austliiUrl": "https://www.austlii.edu.au/cgi-bin/viewdoc/au/cases/cth/HCA/2026/47.html",
+    "jadeUrl": "https://jade.io/alert/open/gE5FjNW-P-RR1KTpgSqljg?go=case&n=2",
+    "files": {
+      "llm": "data/files/hca-2026-47/hca-2026-47.md"
+    },
+    "flags": [
+      "Decision construes Victorian legislation (<i>Crimes Act 1958</i> (Vic) ss 322I, 322K, 322L); not directly applicable to WA, which is governed by the <i>Criminal Code</i> (WA).",
+      "Judgment delivered in two sets of reasons reaching the same result; verify paragraph attributions before citing specific passages.",
+      "Offence conduct date 12/03/2016; this was the appellant's third trial — confirm procedural history if relevant."
+    ],
+    "needsReview": {
+      "heldOn": "2026-12-11",
+      "call": "AWARENESS",
+      "problems": 1,
+      "report": "data/audits/2026-12-11/hca-2026-47.md"
+    }
+  },
+  {
     "id": "hca-2026-44",
     "date": "2026-11-11",
     "court": "High Court of Australia",

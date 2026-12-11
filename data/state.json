@@ -2644,60 +2644,28 @@
       "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=bb3d2c9d-27f6-480a-8972-72397607a75d"
     },
     {
-      "id": "hca-2026-48",
-      "citation": "[2026] HCA 48",
-      "courtTag": "HCA",
-      "year": "2026",
-      "num": "48",
-      "caseName": "GBU v The King",
-      "jadeUrl": "https://jade.io/alert/open/gE5FjNW-P-RR1KTpgSqljg?go=case&n=1",
-      "blurb": "GBU v The King [2026] HCA 48",
-      "via": "link",
-      "nameSuspect": false,
-      "firstSeen": "2026-12-03T03:32:11.363163+00:00",
-      "notified": true,
-      "holdReason": "",
-      "heldNotified": false,
-      "catchwords": "",
-      "hcaMeta": {},
-      "ecourtsUrl": ""
-    },
-    {
-      "id": "hca-2026-47",
-      "citation": "[2026] HCA 47",
-      "courtTag": "HCA",
-      "year": "2026",
-      "num": "47",
-      "caseName": "Edmunds v The King",
-      "jadeUrl": "https://jade.io/alert/open/gE5FjNW-P-RR1KTpgSqljg?go=case&n=2",
-      "blurb": "Edmunds v The King [2026] HCA 47",
-      "via": "link",
-      "nameSuspect": false,
-      "firstSeen": "2026-12-03T03:32:11.363169+00:00",
-      "notified": true,
-      "holdReason": "",
-      "heldNotified": false,
-      "catchwords": "",
-      "hcaMeta": {},
-      "ecourtsUrl": ""
-    },
-    {
       "id": "hca-2026-46",
       "citation": "[2026] HCA 46",
       "courtTag": "HCA",
       "year": "2026",
       "num": "46",
-      "caseName": "Pty Ltd v Commonwealth Bank of Australia; Baron v Commonwealth Bank of Australia",
+      "caseName": "Zonia Holdings Pty Ltd v Commonwealth Bank of Australia Baron v Commonwealth Bank of Australia",
       "jadeUrl": "https://jade.io/alert/open/gE5FjNW-P-RR1KTpgSqljg?go=case&n=3",
       "blurb": "Zonia Holdings Pty Ltd v Commonwealth Bank of Australia; Baron v Commonwealth Bank of Australia [2026] HCA 46",
       "via": "link",
       "nameSuspect": false,
       "firstSeen": "2026-12-03T03:32:11.363174+00:00",
       "notified": true,
-      "holdReason": "",
-      "heldNotified": false,
-      "catchwords": "",
-      "hcaMeta": {},
+      "holdReason": "HCA: the Court's catchwords are not criminal — area: Companies — 'Companies – Continuous disclosure – Where Commonwealth Bank of Australia (\"CBA\") subject to Anti-Money Laundering and Counter-Terrorism Fina'",
+      "heldNotified": true,
+      "catchwords": "Companies – Continuous disclosure – Where Commonwealth Bank of Australia (\"CBA\") subject to Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth) (\"AML/CTF Act\") – Where CBA subject to continuous disclosure obligations under Corporations Act 2001 (Cth) and ASX Listing Rules – Where Australian Transaction Reports and Analysis Centre alleged serious and systemic non-compliance by CBA with AML/CTF Act – Where CBA's share price dropped substantially – Where shareholders commenced representative proceedings – Where shareholders contended that CBA contravened continuous disclosure obligations by failing to disclose certain information as to instances of non-compliance with obligations under AML/CTF Act (\"Pleaded Information\") – Whether Pleaded Information was appropriate to be disclosed in its pleaded form – Whether Pleaded Information was incomplete and misleading – Whether completeness and accuracy of Pleaded Information should be dealt with as threshold issue. Words and phrases – \"accuracy of information\", \"ASX\", \"Australian Securities Exchange\", \"class actions\", \"common questions\", \"completeness of information\", \"continuous disclosure\", \"continuous obligation\", \"deeming provision\", \"disclosing entity\", \"disclosure obligation\", \"disclosure requirement\", \"failure to disclose\", \"group members\", \"Intelligent Deposit Machines\", \"listing rules\", \"market sensitive information\", \"material effect\", \"materiality limb\", \"materiality of information\", \"obligation to disclose\", \"pleaded information\", \"representative proceedings\", \"securities\", \"share price\", \"specified events or matters\", \"threshold issue\". Anti-Money Laundering and Counter-Terrorism Financing Act 2006 (Cth) , s 43. Corporations Act 2001 (Cth) , Ch 6CA, ss 674, 677. Federal Court of Australia Act 1976 (Cth) , Pt IVA.",
+      "hcaMeta": {
+        "decided": "02/12/2026",
+        "coram": "Gageler CJ, Gordon, Edelman, Jagot, Beech-Jones JJ",
+        "caseNumber": "S12/2026 S13/2026",
+        "url": "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/zonia-holdings-pty-ltd-v-commonwealth-bank-australia",
+        "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-02/HCA/Zonia%20Holdings%20Pty%20Ltd%20v%20Commonwealth%20Bank%20of%20Australia%20%28S12%20%26%20S13-2026%29%20%5B2026%5D%20HCA%2046.pdf"
+      },
       "ecourtsUrl": ""
     },
     {
@@ -2846,10 +2814,16 @@
       "nameSuspect": false,
       "firstSeen": "2026-12-10T19:21:11.282884+00:00",
       "notified": true,
-      "holdReason": "",
-      "heldNotified": false,
-      "catchwords": "",
-      "hcaMeta": {},
+      "holdReason": "HCA: the Court's catchwords are not criminal — area: Immigration — 'Immigration – Visas – Judicial review – Where delegate refused application for Subclass 888 (Business Innovation and Investment (Permanent))'",
+      "heldNotified": true,
+      "catchwords": "Immigration – Visas – Judicial review – Where delegate refused application for Subclass 888 (Business Innovation and Investment (Permanent)) visa in Significant Investor stream (\"Significant Investor visa\") – Where pathway to Significant Investor visa required visa applicant to hold complying significant investment for whole of given period – Where complying significant investment required investments of given amounts – Where value of visa applicant's investments subsequently decreased below given amounts – Whether requirement to hold complying significant investment for whole of given period met. Words and phrases – \"complying significant investment\", \"held a complying significant investment\", \"significant investor\", \"subject to market exposure\", \"value of required investments\", \"visa\", \"whole of the period\". Migration (IMMI 15/100: Complying Investments) Instrument 2015 (Cth) , ss 6, 12. Migration Regulations 1994 (Cth) , reg 5.19C, Sch 2, cll 188.252, 188.612, 888.241, Sch 8, cl 8557(b).",
+      "hcaMeta": {
+        "decided": "10/12/2026",
+        "coram": "Edelman, Steward, Jagot JJ",
+        "caseNumber": "M94/2026",
+        "url": "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/nguyen-v-minister-immigration-and-citizenship",
+        "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-10/HCA/Nguyen%20v%20Minister%20for%20Immigration%20and%20Citizenship%20%28M94-2026%29%20%5B2026%5D%20HCA%2053.pdf"
+      },
       "ecourtsUrl": ""
     },
     {
@@ -2865,10 +2839,16 @@
       "nameSuspect": false,
       "firstSeen": "2026-12-10T19:21:11.282887+00:00",
       "notified": true,
-      "holdReason": "",
-      "heldNotified": false,
-      "catchwords": "",
-      "hcaMeta": {},
+      "holdReason": "HCA: the Court's catchwords are not criminal — area: Administrative law — 'Administrative law – Certiorari and mandamus – Original jurisdiction under s 75(v) of Constitution – Where first plaintiff applied for Partn'",
+      "heldNotified": true,
+      "catchwords": "Administrative law – Certiorari and mandamus – Original jurisdiction under s 75(v) of Constitution – Where first plaintiff applied for Partner (Migrant) (Class BC) Partner (Subclass 100) visa (\"Permanent Partner visa\") on basis of relationship with second plaintiff – Where Minister granted application for Partner (Provisional) (Class UF) (Subclass 309) visa (\"Provisional Partner visa\") – Where second plaintiff applied for Extended Eligibility (Temporary) (Class TK) Dependent Child (Subclass 445) visas (\"Temporary Dependent Child visas\") on behalf of adopted children of first plaintiff – Where delegate of Minister refused application for Permanent Partner visa – Where Minister conceded decision to refuse visa affected by jurisdictional error – Where plaintiffs sought issue of writ of certiorari quashing decision of delegate – Where plaintiffs sought issue of writs of mandamus directed to remaking decision but only after making of decisions in relation to applications for Temporary Dependent Child visas – Whether appropriate to grant extension of time to make application – Whether failure to comply with s 57 of MigrationAct 1958 (Cth) – Whether duty exists requiring determination of applications for Temporary Dependent Child visas before application for Permanent Partner visa. Words and phrases – \"certiorari\", \"constitutional or other writ\", \"determined according to law\", \"extension of time\", \"jurisdictional error\", \"mandamus\", \"original jurisdiction\", \"partner visa\", \"Permanent Partner visa\", \"primary decision\", \"Provisional Partner visa\", \"relevant information\", \"reviewable migration decision\", \"spouse\", \"Temporary Dependent Child visa\". Constitution , s 75(v). High Court Rules 2004 (Cth) , rr 25.02, 25.09.3. Migration Act 1958 (Cth) , ss 347A, 338(7A), 476, 476A, 476B. Migration Regulations 1994 (Cth) , Sch 2 cll 100.2, 101.2, 309.5, 445.1-445.2, 445.5.",
+      "hcaMeta": {
+        "decided": "10/12/2026",
+        "coram": "Gageler CJ, Jagot, Beech-Jones JJ",
+        "caseNumber": "P25/2026",
+        "url": "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/yesuf-v-minister-home-affairs",
+        "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-10/HCA/Yesuf%20v%20Minister%20for%20Home%20Affairs%20%28P25-2026%29%20%5B2026%5D%20HCA%2052.pdf"
+      },
       "ecourtsUrl": ""
     },
     {
@@ -2884,10 +2864,16 @@
       "nameSuspect": false,
       "firstSeen": "2026-12-10T19:21:11.282888+00:00",
       "notified": true,
-      "holdReason": "",
-      "heldNotified": false,
-      "catchwords": "",
-      "hcaMeta": {},
+      "holdReason": "HCA: the Court's catchwords are not criminal — area: Administrative law — 'Administrative law – Judicial review – Where Homes Victoria owned and managed public housing towers in Victoria pursuant to Housing Act 1983'",
+      "heldNotified": true,
+      "catchwords": "Administrative law – Judicial review – Where Homes Victoria owned and managed public housing towers in Victoria pursuant to Housing Act 1983 (Vic) (\"Act\") – Where Homes Victoria decided to implement policy to demolish and progressively redevelop public housing towers, commencing with three towers in Flemington and North Melbourne (\"Towers\") – Where decision to implement policy made pursuant to s 15(1)(a) of Act – Where s 15(1)(a) confers power on Homes Victoria to develop land vested in it for purposes of Act – Where s 6(2) of Act requires that s 15(1)(a) power be exercised and performed so as by design and intent to promote and achieve Act's objects – Where tenants of Towers not asked to participate in, nor consulted about, decision – Where tenants of Towers contended that s 6(2) required s 15(1)(a) power be exercised by reference to statutory objects – Whether s 6(2) imposed statutory duty on Homes Victoria, in exercising and performing s 15(1)(a) power, \"so as by design and intent to promote and achieve\" Act's objects – Whether Homes Victoria breached statutory duty – Whether decision to implement policy made in breach of statutory duty invalid. Words and phrases – \"consultation\", \"demolish and redevelop\", \"design and intent\", \"development of land\", \"exercise and perform\", \"for the purposes of\", \"housing policy\", \"invalidity\", \"legally recognised interest\", \"management of public housing\", \"materiality\", \"parliamentary intention\", \"participation\", \"policy decision\", \"preliminary condition\", \"presumption\", \"procedural fairness\", \"promote and achieve\", \"promote consultation\", \"proper purpose\", \"public housing\", \"purposes ancillary\", \"redevelopment of land\", \"Redevelopment Program\", \"representative proceeding\", \"residential tenancies\", \"security of tenure\", \"statutory condition\", \"statutory duty\", \"statutory objects\", \"tenants\", \"validity\". Housing Act 1983 (Vic) , ss 6, 15. Supreme Court Act 1986 (Vic) , Pt 4A.",
+      "hcaMeta": {
+        "decided": "10/12/2026",
+        "coram": "Gageler CJ, Gordon, Edelman, Gleeson, Jagot, Beech-Jones JJ",
+        "caseNumber": "M56/2026",
+        "url": "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/saleh-v-homes-victoria",
+        "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-10/HCA/Saleh%20v%20Homes%20Victoria%20%28M56-2026%29%20%5B2026%5D%20HCA%2051.pdf"
+      },
       "ecourtsUrl": ""
     },
     {
@@ -2905,8 +2891,14 @@
       "notified": true,
       "holdReason": "",
       "heldNotified": false,
-      "catchwords": "",
-      "hcaMeta": {},
+      "catchwords": "Criminal law – Defences – Section 22(2) of Criminal Code (Qld) – Honest claim of right – Offence relating to property – Where respondent held native title rights in land – Where clearing land of native vegetation an offence under s 162 of Planning Act 2016 (Qld) – Where Planning Regulation 2017 (Qld) contained exemption for clearing work where traditional Aboriginal or Torres Strait Islander cultural activity – Where evidence did not establish clearing land was exercise of native title rights or traditional Aboriginal or Torres Strait Islander cultural activity – Whether s 162 of Planning Act an offence relating to property within s 22(2) of Criminal Code – Whether honest claim of right within s 22(2) of Criminal Code . Words and phrases – \"Aboriginal or Torres Strait Islander cultural activity\", \"act\", \"act done or omitted to be done\", \"beyond reasonable doubt\", \"claim of right\", \"criminal law\", \"criminal liability\", \"cultural activity\", \"defence\", \"exempt clearing work\", \"honest claim of right\", \"honesty\", \"ignorance of the law\", \"intention to defraud\", \"law of the jurisdiction\", \"native title\", \"native title rights\", \"native vegetation\", \"offence relating to property\", \"prohibited development\", \"property\", \"traditional cultural activity\", \"unfounded in fact\", \"unfounded in law\", \"well founded\". Criminal Code (Qld) , ss 1, 22(2), 36. Planning Act 2016 (Qld) , s 162. Planning Regulation 2017 (Qld) , Sch 21, Pt 1, s 1(5).",
+      "hcaMeta": {
+        "decided": "10/12/2026",
+        "coram": "Gageler CJ, Gordon, Edelman, Steward, Gleeson, Jagot, Beech-Jones JJ",
+        "caseNumber": "B24/2026",
+        "url": "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/redland-city-council-v-burns",
+        "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-10/HCA/Redland%20City%20Council%20v%20Burns%20%28B24-2026%29%20%5B2026%5D%20HCA%2050.pdf"
+      },
       "ecourtsUrl": ""
     },
     {
@@ -2922,10 +2914,16 @@
       "nameSuspect": false,
       "firstSeen": "2026-12-10T19:21:11.282892+00:00",
       "notified": true,
-      "holdReason": "",
-      "heldNotified": false,
-      "catchwords": "",
-      "hcaMeta": {},
+      "holdReason": "HCA: the Court's catchwords are not criminal — area: Patents; mixture or compound of substances) for therapeutic use\" whose application involves specified interaction with human physiological system or action on infectious agent, toxin or poison in human body — 'Patents – Extension of patent term – Where s 70(2)(a) of Patents Act 1990 (Cth) permits extension of term of patent for \"pharmaceutical subs'",
+      "heldNotified": true,
+      "catchwords": "Patents – Extension of patent term – Where s 70(2)(a) of Patents Act 1990 (Cth) permits extension of term of patent for \"pharmaceutical substance per se\" – Where \"pharmaceutical substance\" defined to mean \"substance (including ... mixture or compound of substances) for therapeutic use\" whose application involves specified interaction with human physiological system or action on infectious agent, toxin or poison in human body – Where no patent in Australia for aripiprazole – Where patentee held patent for \"Controlled release sterile injectable aripiprazole formulation\" – Where patentee sought extension of patent term – Whether \"formulation\" (consisting of active pharmaceutical ingredient and non-active ingredients) can be \"pharmaceutical substance\" for purposes of s 70(2)(a). Words and phrases – \"active pharmaceutical ingredient\", \"application\", \"Australian Register of Therapeutic Goods\", \"compound\", \"controlled release\", \"extension of term\", \"formulation\", \"mixture\", \"patent\", \"patent term\", \"pharmaceutical substance\", \"pharmaceutical substance per se\", \"springboarding\", \"substance\", \"therapeutic substance\", \"therapeutic use\". Patents Act 1990 (Cth) , ss 70, 78, 119A, Sch 1. Patents Act 1952 (Cth) , ss 6, 90(1), 92.",
+      "hcaMeta": {
+        "decided": "10/12/2026",
+        "coram": "Gageler CJ, Gordon, Edelman, Steward, Jagot JJ",
+        "caseNumber": "S20/2026",
+        "url": "https://www.hcourt.gov.au/cases-and-judgments/judgments/judgments-1998-current/otsuka-pharmaceutical-co-ltd-v-sun-pharma-anz-pty-ltd",
+        "pdf": "https://www.hcourt.gov.au/sites/default/files/eresources/2026-12-10/HCA/Otsuka%20Pharmaceutical%20Co%20Ltd%20v%20Sun%20Pharma%20ANZ%20Pty%20Ltd%20%28S20-2026%29%20%5B2026%5D%20HCA%2049.pdf"
+      },
       "ecourtsUrl": ""
     },
     {
@@ -2946,16 +2944,48 @@
       "catchwords": "",
       "hcaMeta": {},
       "ecourtsUrl": ""
+    },
+    {
+      "id": "wasc-2026-559",
+      "citation": "[2026] WASC 559",
+      "courtTag": "WASC",
+      "year": "2026",
+      "num": "559",
+      "caseName": "for Western Australia v DAMD by his guardian ad litem the Public Advocate [No 2]",
+      "jadeUrl": "https://jade.io/alert/open/F80XmrB9kE3n9HM3121qgA?go=case&n=45",
+      "blurb": "Attorney General for Western Australia v DAMD by his guardian ad litem the Public Advocate [No 2] [2026] WASC 559",
+      "via": "link",
+      "nameSuspect": true,
+      "firstSeen": "2026-12-11T20:32:47.522562+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "",
+      "hcaMeta": {},
+      "ecourtsUrl": ""
+    },
+    {
+      "id": "wasc-2025-460",
+      "citation": "[2025] WASC 460",
+      "courtTag": "WASC",
+      "year": "2025",
+      "num": "460",
+      "caseName": "Attorney General v Damd by His Guardian Ad Litem the Public Advocate",
+      "jadeUrl": "https://jade.io/summary/mnc/2025/WASC/460",
+      "blurb": "Criminal Law (Mental Impairment) Act 2003 (WA) - Respondent subject to a limiting term which had expired - Application for an extended custody order - Turns on own facts",
+      "via": "ecourts",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-11T20:32:47.522565+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "Criminal Law (Mental Impairment) Act 2003 (WA) - Respondent subject to a limiting term which had expired - Application for an extended custody order - Turns on own facts",
+      "hcaMeta": {},
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=388f2f91-1b7a-4127-8ac5-d61efc726c65"
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2017-171",
-    "wasca-2021-85",
-    "wasca-2015-7",
-    "wasca-2000-350",
-    "wasca-2006-14",
-    "wasca-2002-75",
     "wasca-2013-8",
     "wasca-2018-107",
     "wasca-2022-79",
@@ -3449,7 +3479,13 @@
     "wasc-2026-550",
     "wadc-2026-111",
     "wasc-2026-556",
-    "wasc-2026-548"
+    "wasc-2026-548",
+    "wasc-2026-553",
+    "wasc-2026-552",
+    "hcasj-2026-44",
+    "wasc-2026-554",
+    "wasc-2026-542",
+    "wadc-2026-117"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
