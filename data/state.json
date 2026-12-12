@@ -1645,25 +1645,6 @@
       "ecourtsUrl": ""
     },
     {
-      "id": "wasc-2026-440",
-      "citation": "[2026] WASC 440",
-      "courtTag": "WASC",
-      "year": "2026",
-      "num": "440",
-      "caseName": "Attorney General v WAW by his guardian ad litem the Public Advocate [No 2]",
-      "jadeUrl": "https://jade.io/viewArticle.html?aid=1275070&pid=114729003&h=363231037",
-      "blurb": "Attorney General v WAW by his guardian ad litem the Public Advocate [No 2] [2026] WASC 440",
-      "via": "link",
-      "nameSuspect": false,
-      "firstSeen": "2026-10-13T11:29:43.608178+00:00",
-      "notified": true,
-      "holdReason": "",
-      "heldNotified": false,
-      "catchwords": "Criminal law - Criminal Law (Mental Impairment) Act 2023 (WA) - Review of extended custody order - Whether extended custody order should be confirmed - Whether an unacceptable risk that the supervised person would commit a serious offence if not subject to the extended custody order - Extended custody order confirmed - Turns on own facts",
-      "hcaMeta": {},
-      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=cfd543fe-84c5-4c0b-ae92-05c29cce9cc4"
-    },
-    {
       "id": "hca-2026-38",
       "citation": "[2026] HCA 38",
       "courtTag": "HCA",
