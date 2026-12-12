@@ -2960,9 +2960,9 @@
       "notified": true,
       "holdReason": "",
       "heldNotified": false,
-      "catchwords": "",
+      "catchwords": "Criminal Law - Criminal Law (Mental Impairment) Act 2023 (WA) - Review of extended custody order - Whether an unacceptable risk that the supervised person would commit a serious offence if not subject to the extended custody order - Whether the risk is adequately managed through a community supervision order",
       "hcaMeta": {},
-      "ecourtsUrl": ""
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=463c0855-d01e-4c6e-96db-b8a556df8dac"
     },
     {
       "id": "wasc-2025-460",
@@ -2982,13 +2982,29 @@
       "catchwords": "Criminal Law (Mental Impairment) Act 2003 (WA) - Respondent subject to a limiting term which had expired - Application for an extended custody order - Turns on own facts",
       "hcaMeta": {},
       "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=388f2f91-1b7a-4127-8ac5-d61efc726c65"
+    },
+    {
+      "id": "wadc-2026-119",
+      "citation": "[2026] WADC 119",
+      "courtTag": "WADC",
+      "year": "2026",
+      "num": "119",
+      "caseName": "The State of Western Australia v Garlett [No 2]",
+      "jadeUrl": "https://jade.io/summary/mnc/2026/WADC/119",
+      "blurb": "Criminal law - Accused acquitted by reason of mental impairment - Making of custody order - Setting of limiting term - Meaning of requirement not to take into account mental impairment - Effect of statutory assumption - Effect upon factual findings - Operation of s 50(2)(b) of the Criminal Law (Mental Impairment) Act 2023 (WA)",
+      "via": "ecourts",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-12T09:59:28.872672+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "Criminal law - Accused acquitted by reason of mental impairment - Making of custody order - Setting of limiting term - Meaning of requirement not to take into account mental impairment - Effect of statutory assumption - Effect upon factual findings - Operation of s 50(2)(b) of the Criminal Law (Mental Impairment) Act 2023 (WA)",
+      "hcaMeta": {},
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=ca585e57-fc0b-4605-8955-e4cf7936229e"
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2013-8",
-    "wasca-2018-107",
-    "wasca-2022-79",
     "wasca-2001-383",
     "wasca-2012-118",
     "wasca-2008-1",
@@ -3485,7 +3501,10 @@
     "hcasj-2026-44",
     "wasc-2026-554",
     "wasc-2026-542",
-    "wadc-2026-117"
+    "wadc-2026-117",
+    "wasc-2026-561",
+    "wasc-2026-558",
+    "wasc-2026-557"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
