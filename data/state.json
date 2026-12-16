@@ -3001,12 +3001,48 @@
       "catchwords": "",
       "hcaMeta": {},
       "ecourtsUrl": ""
+    },
+    {
+      "id": "wasc-2026-562",
+      "citation": "[2026] WASC 562",
+      "courtTag": "WASC",
+      "year": "2026",
+      "num": "562",
+      "caseName": "Attorney General for Western Australia v Big by His Guardian Ad Litem the Public Advocate [No 2]",
+      "jadeUrl": "https://jade.io/summary/mnc/2026/WASC/562",
+      "blurb": "Criminal Law (Mental Impairment) Act 2003 (WA) - Application for an extended custody order - Whether an unacceptable risk that the supervised person would commit a serious offence if not subject to an extended custody order - Turns on own facts",
+      "via": "ecourts",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-16T15:08:41.489792+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "Criminal Law (Mental Impairment) Act 2003 (WA) - Application for an extended custody order - Whether an unacceptable risk that the supervised person would commit a serious offence if not subject to an extended custody order - Turns on own facts",
+      "hcaMeta": {},
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=39526c2d-780a-4cba-b58f-f35149b3c9b0"
+    },
+    {
+      "id": "wadc-2026-122",
+      "citation": "[2026] WADC 122",
+      "courtTag": "WADC",
+      "year": "2026",
+      "num": "122",
+      "caseName": "Re Jea (pseudonym Initials)",
+      "jadeUrl": "https://jade.io/summary/mnc/2026/WADC/122",
+      "blurb": "Criminal injuries compensation - Appeal from assessor's decision - Refusal to grant an extension of time - Whether alleged offending occurred - Relevance of delay in complaining in the context of childhood sexual abuse - Whether appellant suffered injury as a consequence of alleged offending - Whether alleged offending materially contributed to injury - Non-pecuniary damages for injuries sustained as a result of familial childhood sexual offending - Whether appellant mitigated her loss",
+      "via": "ecourts",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-16T15:08:41.489796+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "Criminal injuries compensation - Appeal from assessor's decision - Refusal to grant an extension of time - Whether alleged offending occurred - Relevance of delay in complaining in the context of childhood sexual abuse - Whether appellant suffered injury as a consequence of alleged offending - Whether alleged offending materially contributed to injury - Non-pecuniary damages for injuries sustained as a result of familial childhood sexual offending - Whether appellant mitigated her loss",
+      "hcaMeta": {},
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=a73d81ed-2dd3-4a23-a290-20268c9495ab"
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2015-45",
-    "wasca-2017-196",
     "wasca-2006-80",
     "wasca-2008-243",
     "wasca-2018-5",
@@ -3504,7 +3540,9 @@
     "hcasj-2026-46",
     "hcasj-2026-45",
     "wasc-2026-566",
-    "wasc-2026-565"
+    "wasc-2026-565",
+    "wadc-2026-120",
+    "wadc-2026-98"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
