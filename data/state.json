@@ -3055,9 +3055,9 @@
       "notified": true,
       "holdReason": "",
       "heldNotified": false,
-      "catchwords": "",
+      "catchwords": "Criminal law - Appeal against sentence - Whether spent conviction order ought to have been made - Breach of violence restraining order contrary to s 61(1A) of the Restraining Orders Act 1997 (WA) - Turns on own facts",
       "hcaMeta": {},
-      "ecourtsUrl": ""
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=31f8448a-b73e-4c4c-9c62-6f4395548cb2"
     },
     {
       "id": "wasc-2026-571",
@@ -3074,19 +3074,32 @@
       "notified": true,
       "holdReason": "",
       "heldNotified": false,
-      "catchwords": "",
+      "catchwords": "Criminal law - Application for trial by judge alone - Accused charged with one count of murder and one count of being armed with an offensive instrument likely to cause fear - Sole issue at trial is the application of s 27 of the Criminal Code 1913 (WA) - Where it is unlikely that there will be any factual issues that require the application of objective community standards - Where defence submit it is in the interests of justice that the trial be by judge alone",
       "hcaMeta": {},
-      "ecourtsUrl": ""
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=25db7cdb-6fdd-4bde-b160-f3b67e828654"
+    },
+    {
+      "id": "wasca-2026-178",
+      "citation": "[2026] WASCA 178",
+      "courtTag": "WASCA",
+      "year": "2026",
+      "num": "178",
+      "caseName": "TDB v The State of Western Australia [No 2]",
+      "jadeUrl": "https://jade.io/summary/mnc/2026/WASCA/178",
+      "blurb": "Criminal law - Inconsistent verdicts - Three counts of sexual penetration of a child alleged as part of a course of conduct on the same occasion - Guilty verdicts on two counts and not guilty verdict on a third count - Whether there is an available chain of reasoning which enables the verdicts to be properly reconciled",
+      "via": "ecourts",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-17T10:49:30.244918+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "Criminal law - Inconsistent verdicts - Three counts of sexual penetration of a child alleged as part of a course of conduct on the same occasion - Guilty verdicts on two counts and not guilty verdict on a third count - Whether there is an available chain of reasoning which enables the verdicts to be properly reconciled",
+      "hcaMeta": {},
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=51926ea8-9f52-4643-93f5-22000e98ed99"
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2008-243",
-    "wasca-2018-5",
-    "wasca-2001-77",
-    "wasca-2014-91",
-    "wasca-2015-33",
-    "wasca-2006-94",
     "wasca-2016-128",
     "wasca-2023-16",
     "wasca-2009-53",
@@ -3580,7 +3593,13 @@
     "wasc-2026-565",
     "wadc-2026-120",
     "wadc-2026-98",
-    "wasc-2026-569"
+    "wasc-2026-569",
+    "wasc-2026-575",
+    "wasc-2026-568",
+    "wasc-2024-489",
+    "wasc-2025-529",
+    "wasc-2025-457",
+    "wasc-2026-301"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
