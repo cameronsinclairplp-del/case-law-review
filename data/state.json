@@ -3096,16 +3096,29 @@
       "catchwords": "Criminal law - Inconsistent verdicts - Three counts of sexual penetration of a child alleged as part of a course of conduct on the same occasion - Guilty verdicts on two counts and not guilty verdict on a third count - Whether there is an available chain of reasoning which enables the verdicts to be properly reconciled",
       "hcaMeta": {},
       "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=51926ea8-9f52-4643-93f5-22000e98ed99"
+    },
+    {
+      "id": "wadc-2026-125",
+      "citation": "[2026] WADC 125",
+      "courtTag": "WADC",
+      "year": "2026",
+      "num": "125",
+      "caseName": "Re Ah",
+      "jadeUrl": "https://jade.io/summary/mnc/2026/WADC/125",
+      "blurb": "Criminal Injuries Compensation - Appeal from Assessor's decision - Whether award of compensation is inadequate - Non-pecuniary damages for injuries sustained as a result of family violence committed over many years - Whether appellant mitigated her loss - Whether the appellant can establish a loss of earning capacity as a result of her injuries",
+      "via": "ecourts",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-18T10:25:02.517134+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "Criminal Injuries Compensation - Appeal from Assessor's decision - Whether award of compensation is inadequate - Non-pecuniary damages for injuries sustained as a result of family violence committed over many years - Whether appellant mitigated her loss - Whether the appellant can establish a loss of earning capacity as a result of her injuries",
+      "hcaMeta": {},
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=c0545c2f-dd2c-4e1e-b7d3-66b2886b1e6a"
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2016-128",
-    "wasca-2023-16",
-    "wasca-2009-53",
-    "wasca-2017-193",
-    "wasca-2016-231",
-    "wasca-2018-200",
     "wasca-2024-104",
     "wasca-2001-209",
     "wasca-2009-100",
@@ -3599,7 +3612,13 @@
     "wasc-2024-489",
     "wasc-2025-529",
     "wasc-2025-457",
-    "wasc-2026-301"
+    "wasc-2026-301",
+    "wasc-2025-288",
+    "wasc-2026-574",
+    "wasc-2026-564",
+    "wasc-2026-435",
+    "wasc-2026-384",
+    "wadc-2026-124"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
