@@ -3153,11 +3153,29 @@
       "catchwords": "Criminal law - Single judge appeal - Leave to appeal - Whether second appeal competent",
       "hcaMeta": {},
       "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=bf89e608-321f-498c-9501-4dc60df4fd56"
+    },
+    {
+      "id": "wasc-2026-590",
+      "citation": "[2026] WASC 590",
+      "courtTag": "WASC",
+      "year": "2026",
+      "num": "590",
+      "caseName": "Winmar v SCUTT",
+      "jadeUrl": "https://jade.io/alert/open/Df702yAP-OjH5ZWffVekYQ?go=case&n=45",
+      "blurb": "Winmar v SCUTT [2026] WASC 590",
+      "via": "link",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-21T19:39:43.248855+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "",
+      "hcaMeta": {},
+      "ecourtsUrl": ""
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2012-230",
     "wasca-2015-31",
     "wasca-2005-197",
     "wasca-2006-186",
@@ -3656,7 +3674,8 @@
     "wasc-2026-577",
     "wasc-2026-583",
     "wasc-2026-579",
-    "wasc-2026-580"
+    "wasc-2026-580",
+    "wasc-2026-585"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
