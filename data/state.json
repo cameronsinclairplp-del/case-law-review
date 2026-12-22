@@ -3131,16 +3131,32 @@
       "notified": true,
       "holdReason": "",
       "heldNotified": false,
-      "catchwords": "",
+      "catchwords": "Criminal law - Single judge appeal - Appeal against conviction - Contempt of court by wilfully insulting a person constituting the court - Whether miscarriage of justice - Where Magistrate refused to adjourn trial - Whether Magistrate failed to accord the appellant procedural fairness by dealing with contempt summarily",
       "hcaMeta": {},
-      "ecourtsUrl": ""
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=306c4ba5-0e8a-4b35-8749-2ee763a7128f"
+    },
+    {
+      "id": "wadc-2026-128",
+      "citation": "[2026] WADC 128",
+      "courtTag": "WADC",
+      "year": "2026",
+      "num": "128",
+      "caseName": "Re Tt",
+      "jadeUrl": "https://jade.io/summary/mnc/2026/WADC/128",
+      "blurb": "Criminal Injuries Compensation - Appeal from Assessor's decision - Whether extension of time should be granted - Whether appellant was the victim of alleged offences - What regard can be had to compensation awards given to family members for injuries arising from the same offending context - Whether the appellant failed to assist by not reporting the alleged offending - Whether appellant mitigated his loss - Whether the appellant can establish a loss of earning capacity as a result of his injuries",
+      "via": "ecourts",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-22T11:04:55.902520+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "Criminal Injuries Compensation - Appeal from Assessor's decision - Whether extension of time should be granted - Whether appellant was the victim of alleged offences - What regard can be had to compensation awards given to family members for injuries arising from the same offending context - Whether the appellant failed to assist by not reporting the alleged offending - Whether appellant mitigated his loss - Whether the appellant can establish a loss of earning capacity as a result of his injuries",
+      "hcaMeta": {},
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=ca7ddcd3-d0b6-49cd-a5fc-0bef4bf3a58b"
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2015-31",
-    "wasca-2005-197",
-    "wasca-2006-186",
     "wasca-2009-176",
     "wasca-2016-192",
     "wasca-2018-222",
@@ -3637,7 +3653,10 @@
     "wasc-2026-583",
     "wasc-2026-579",
     "wasc-2026-580",
-    "wasc-2026-585"
+    "wasc-2026-585",
+    "wasc-2026-586",
+    "wasc-2026-584",
+    "wasc-2026-582"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
