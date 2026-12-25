@@ -3176,8 +3176,6 @@
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2024-96",
-    "wasca-2009-85",
     "wasca-2003-190",
     "wasca-2003-278",
     "wasca-2023-51",
@@ -3675,7 +3673,9 @@
     "wasc-2026-596",
     "wasc-2026-597",
     "wasc-2026-588",
-    "wasc-2026-603"
+    "wasc-2026-603",
+    "wasc-2025-571",
+    "wasc-2025-570"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
