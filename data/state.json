@@ -3020,17 +3020,29 @@
       "catchwords": "Criminal injuries compensation - Appeal against assessor's decision to refuse claim - Death of de facto - Death from electrocution caused by use of unlawfully made electrical device - Offence committed by respondent - Entitlement to make an appeal - Extension of time - Insufficient evidence of commission of separate offence - Causation - Loss - Inadequate information and submissions relating to loss - Decision of Assessor reversed - Appeal allowed - Remittal back to assessor for determination of quantum",
       "hcaMeta": {},
       "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=e406ca3a-9bca-4f0f-831b-eec2f4dbed2c"
+    },
+    {
+      "id": "wasc-2026-306",
+      "citation": "[2026] WASC 306",
+      "courtTag": "WASC",
+      "year": "2026",
+      "num": "306",
+      "caseName": "Inteforge Pty Ltd v Bhagwan Marine Pty Ltd",
+      "jadeUrl": "https://jade.io/summary/mnc/2026/WASC/306",
+      "blurb": "Evidence – Whether the court has power to reverse or alter evidentiary rulings and the applicable test for doing so – Whether the court should re-open rulings made during trial to reject the tender of documentary material under s 79C(2a) of the Evidence Act 1906 (WA) Evidence - Whether report from diving company, quotation letters from third party supplier, and survey statements from Bureau Veritas are relevant to matters in issue - Whether documents are 'business records' for the purposes of s 79C(2a) of the Evidence Act 1906 (WA) - Whether tender of documents is permissible under s 79C(2a) - Whether admission of such documents should otherwise be rejected on discretionary grounds as to prejudice - Turns on own facts",
+      "via": "ecourts",
+      "nameSuspect": false,
+      "firstSeen": "2026-12-31T11:58:33.333614+00:00",
+      "notified": true,
+      "holdReason": "",
+      "heldNotified": false,
+      "catchwords": "Evidence – Whether the court has power to reverse or alter evidentiary rulings and the applicable test for doing so – Whether the court should re-open rulings made during trial to reject the tender of documentary material under s 79C(2a) of the Evidence Act 1906 (WA) Evidence - Whether report from diving company, quotation letters from third party supplier, and survey statements from Bureau Veritas are relevant to matters in issue - Whether documents are 'business records' for the purposes of s 79C(2a) of the Evidence Act 1906 (WA) - Whether tender of documents is permissible under s 79C(2a) - Whether admission of such documents should otherwise be rejected on discretionary grounds as to prejudice - Turns on own facts",
+      "hcaMeta": {},
+      "ecourtsUrl": "https://ecourts.justice.wa.gov.au/eCourtsPortal/Decisions/ViewDecision?id=22aa174d-59ab-4063-ab0d-ef5420b12ebb"
     }
   ],
   "processed": [],
   "screenedSeen": [
-    "wasca-2003-278",
-    "wasca-2023-51",
-    "wasca-2017-95",
-    "wasca-2021-20",
-    "wasca-2021-44",
-    "wasca-2006-120",
-    "wasca-2015-167",
     "wasca-2021-59",
     "wasca-2004-35",
     "wasca-2002-183",
@@ -3523,7 +3535,14 @@
     "wasc-2026-603",
     "wasc-2025-571",
     "wasc-2025-570",
-    "wasc-2026-600"
+    "wasc-2026-600",
+    "wasc-2026-605",
+    "wasc-2026-604",
+    "wadc-2026-129",
+    "wasc-2026-167",
+    "wasc-2026-294",
+    "wasc-2026-368",
+    "wasc-2026-607"
   ],
   "note": "Durable retry queue: cases seen in a Jade alert whose judgment wasn't yet published. Retried every run until resolved or aged out (> 60 days). 'processed' = Message-IDs of judgment emails already ingested (see fetch_submissions). 'screenedSeen' = ids already named in a 'screened out' email, so each is reported ONCE rather than on every run its alert stays in the IMAP window. Written by pipeline/update.py."
 }
